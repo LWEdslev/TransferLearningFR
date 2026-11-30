@@ -1,7 +1,7 @@
 **WIP**
 
 # Adapting foundation models for face recogntion
-This project contains the files for the [Deep Learning for Visual Recognition course](https://github.com/klaverhenrik/Deep-Learning-for-Visual-Recognition-2026) at Aarhus University in fall 2026.
+This project contains the file for the [Deep Learning for Visual Recognition course](https://github.com/klaverhenrik/Deep-Learning-for-Visual-Recognition-2026) at Aarhus Universtiy in Fall 2026.
 
 ## Structure
 ```
