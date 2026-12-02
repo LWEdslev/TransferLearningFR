@@ -11,7 +11,7 @@ resnet_playground/
 ├── LICENSE
 │
 ├── experiments.ipynb     # training the final experiments used
-├── TODO final eval script     # the 
+├── evaluate.ipynb        # the evaluation script using LFW
 |
 ├── other/                # different mostly unstructured files that were used to try out various smaller things during training
    ├── charts.ipynb       # charts.ipynb to create the similarity curve figure
